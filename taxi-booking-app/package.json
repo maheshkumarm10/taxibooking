@@ -1,0 +1,14 @@
+{
+  "name": "taxi-booking-app",
+  "version": "1.0.0",
+  "description": "AI-driven taxi booking platform - MERN stack",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
